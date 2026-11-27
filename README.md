@@ -1,10 +1,21 @@
 # Shokri Samara — Portfolio
 
-React + Vite + Tailwind CSS + Framer Motion.
+My personal portfolio website: who I am, the full-stack and AI projects I have built, and how to reach me.
+
+**Live:** https://shokri-samara.onrender.com
+
+## Tech stack
+
+- React 19 + TypeScript
+- Vite
+- Tailwind CSS 4
+- Framer Motion (animations)
+- Radix UI / shadcn components
+- Wouter (routing)
 
 ## Run locally
 
-Requires Node.js 20 or newer (https://nodejs.org).
+Requires Node.js 20 or newer.
 
 ```bash
 npm install
@@ -13,18 +24,18 @@ npm run dev
 
 The site opens at http://localhost:5173
 
-## Build for production
+## Build
 
 ```bash
-npm run build
+npm run build      # production build in dist/
+npm run typecheck  # TypeScript check
 ```
 
-The finished site is in `dist/`. You can deploy it to Vercel or Netlify
-(build command: `npm run build`, output folder: `dist`).
+Deployed on Render as a static site (build command `npm install && npm run build`, publish directory `dist`).
 
-## Where to edit
+## Project structure
 
-- `src/data/profile.ts` — all the text: bio, links, projects, skills.
-- `public/profile.jpg` — your photo (square works best). If it is missing, an "SS" monogram is shown.
-- `src/pages/home.tsx` — the page layout and sections.
-- `src/index.css` — colours, fonts and animations.
+- `src/data/profile.ts` — all content: bio, links, projects and skills
+- `src/pages/home.tsx` — page layout and sections
+- `src/components/` — shared and UI components
+- `src/index.css` — theme, fonts and animations
