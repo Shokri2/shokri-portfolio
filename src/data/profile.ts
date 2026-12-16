@@ -18,7 +18,7 @@ export const profile = {
   links: {
     github: "https://github.com/Shokri2",
     linkedin: "https://www.linkedin.com/in/shokri-samara",
-    email: "shokriadnan2005@gmail.com",
+    email: "shokrisamara@gmail.com",
     cv: "",
   },
 };
