@@ -8,7 +8,7 @@ My personal website: the projects I built, what they do and how to reach me.
 
 ## Stack
 
-React (JavaScript), Vite and plain CSS. No UI library.
+React (JavaScript), Vite and plain CSS. No UI library. The CSS is built into `index.html`, so the page never shows without styles.
 
 ## Run it
 
@@ -25,7 +25,7 @@ The site opens at http://localhost:5173
 
 - `src/data.js`: all the text: projects, results, skills and links
 - `src/App.jsx`: the page
-- `src/components/`: project card, error rate bars and facts list
+- `src/components/`: the booking demo, project panels, wrong-word squares and facts list
 - `public/`: project images and the CV
 
 Every push to `main` runs the lint and the build on GitHub Actions. Render serves `dist/` as a static site.

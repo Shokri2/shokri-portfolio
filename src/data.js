@@ -22,6 +22,7 @@ export const projects = [
     alt: "A farmer's request in AL-HASAD GATE with the agronomist's answer",
     demo: "https://al-hasad-gate.onrender.com",
     code: "https://github.com/Shokri2/final-project-full-stack",
+    theme: "farm",
   },
   {
     name: "Clinic Management System",
@@ -37,28 +38,22 @@ export const projects = [
     alt: "The home page of the clinic website",
     demo: "https://shokri-clinic.onrender.com",
     code: "https://github.com/Shokri2/Backend2026-Clinic",
+    theme: "clinic",
   },
   {
-    name: "TFC Stores",
+    name: "The Four Coders website",
     summary:
-      "A live subscription platform where businesses open their own branded online store. Built and run by The Four Coders, the four-person team I work in.",
-    stack: "Team project",
-    image: "/projects/tfc-stores.webp",
-    alt: "The TFC Stores home page in Arabic",
-    demo: "https://store.tfs.ink",
-  },
-  {
-    name: "Tashabok",
-    summary:
-      "The Four Coders' second live platform. It helps computer science and IoT students with their graduation projects.",
-    stack: "Team project",
-    image: "/projects/tashabok.webp",
-    alt: "The Tashabok home page in Arabic",
-    demo: "https://projects.tfs.ink",
+      "The website of a software company in Amman, in English and Arabic. I built it, and I work with the team as a freelance web developer.",
+    points: [],
+    stack: "Freelance work",
+    image: "/projects/tfc-website.webp",
+    alt: "The home page of The Four Coders website",
+    demo: "https://tfs.ink",
+    theme: "company",
   },
 ];
 
-// Error rates in percent: lower is better
+// value: wrong words out of 100, so lower is better
 export const speechProjects = [
   {
     name: "Sawtak Trip",

@@ -1,9 +1,7 @@
-export default function Project({ name, summary, points = [], stack, image, alt, demo, code }) {
+export default function Project({ name, summary, points, stack, image, alt, demo, code, theme }) {
   return (
-    <article className="project">
-      <img src={image} alt={alt} width="1280" height="800" loading="lazy" />
-
-      <div>
+    <article className={`project ${theme}`}>
+      <div className="project-text">
         <h3>{name}</h3>
         <p>{summary}</p>
 
@@ -15,10 +13,10 @@ export default function Project({ name, summary, points = [], stack, image, alt,
           </ul>
         )}
 
-        <p className="stack">{stack}</p>
+        <p className="tools">{stack}</p>
 
         <p className="links">
-          <a href={demo} aria-label={`Open ${name}`}>
+          <a className="button" href={demo} aria-label={`Open ${name}`}>
             Open the site
           </a>
           {code && (
@@ -28,6 +26,10 @@ export default function Project({ name, summary, points = [], stack, image, alt,
           )}
         </p>
       </div>
+
+      <a className="shot" href={demo} tabIndex="-1" aria-hidden="true">
+        <img src={image} alt={alt} width="1600" height="1000" loading="lazy" />
+      </a>
     </article>
   );
 }
