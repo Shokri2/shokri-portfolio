@@ -3,7 +3,7 @@
 export const profile = {
   name: "Shokri Samara",
   firstName: "Shokri",
-  initials: "SS",
+  photo: "/shokri-samara.webp",
   title: "Full Stack & AI Developer",
   stack: "React & Node.js · AI agents",
   location: "Amman, Jordan",

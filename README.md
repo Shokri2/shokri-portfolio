@@ -31,6 +31,6 @@ The site opens at http://localhost:5173
 - `src/App.jsx`: the page
 - `src/components/`: one file for each section, plus the small shared parts
 - `src/index.css`: colors, fonts and animations
-- `public/`: the CV and the icon
+- `public/`: the CV, the photo and the icon
 
 Every push to `main` runs the lint and the build on GitHub Actions. Render serves `dist/` as a static site.

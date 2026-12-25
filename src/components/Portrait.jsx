@@ -45,14 +45,13 @@ export default function Portrait() {
           </pre>
         </div>
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_60%,transparent_20%,hsl(224_45%_5%/0.85)_75%)]" />
-        <div className="absolute inset-[14%] flex items-center justify-center rounded-full border border-primary/40 bg-background/70 backdrop-blur-sm">
-          <span className="font-display text-[5.5rem] sm:text-[7rem] font-extrabold tracking-tighter text-primary">
-            {profile.initials}
-          </span>
-          <span className="absolute bottom-[18%] font-mono text-[10px] tracking-[0.3em] text-muted-foreground">
-            FULL&nbsp;STACK&nbsp;·&nbsp;AI
-          </span>
-        </div>
+        <img
+          src={profile.photo}
+          alt={profile.name}
+          width="424"
+          height="424"
+          className="absolute inset-[14%] h-[72%] w-[72%] rounded-full object-cover ring-2 ring-primary/50"
+        />
       </div>
       <motion.div
         initial={{ opacity: 0, x: 20 }}
